@@ -1,0 +1,10 @@
+streamlit
+python-dotenv
+openai
+chromadb
+pypdf
+python-docx
+beautifulsoup4
+requests
+pandas
+scikit-learn
